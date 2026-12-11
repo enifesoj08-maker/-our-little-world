@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Little World ♡</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #f9f1ed;
+    color: #594b49;
+    overflow-x: hidden;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(
+        160deg,
+        #f8e9e5,
+        #f5d9d4,
+        #ead5dc
+    );
+    position: relative;
+}
+
+.small-title {
+    font-size: 13px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    color: #9c7779;
+}
+
+h1 {
+    font-size: clamp(42px, 9vw, 75px);
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    font-size: 17px;
+    font-style: italic;
+    color: #876e70;
+    margin-bottom: 35px;
+}
+
+.penguins {
+    font-size: 75px;
+    margin: 15px 0 35px;
+}
+
+button {
+    background: #a77f83;
+    color: white;
+    border: none;
+    padding: 16px 35px;
+    border-radius: 40px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #89656a;
+    transform: translateY(-3px);
+}
+
+.heart {
+    position: absolute;
+    color: #c28e96;
+    opacity: 0.5;
+    font-size: 22px;
+}
+
+.heart.one {
+    top: 15%;
+    left: 15%;
+}
+
+.heart.two {
+    top: 25%;
+    right: 17%;
+}
+
+.heart.three {
+    bottom: 15%;
+    left: 22%;
+}
+
+.heart.four {
+    bottom: 25%;
+    right: 15%;
+}
+
+.content {
+    min-height: 65vh;
+    padding: 100px 25px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.content h2 {
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.content p {
+    max-width: 500px;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 13px;
+    color: #a78c8d;
+}
+
+.hidden {
+    display: none;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+    <span class="heart one">♡</span>
+    <span class="heart two">✧</span>
+    <span class="heart three">♡</span>
+    <span class="heart four">✧</span>
+
+    <div class="small-title">
+        A little place for us
+    </div>
+
+    <h1>Our Little World</h1>
+
+    <p class="subtitle">
+        Two hearts, two places, one little world.
+    </p>
+
+    <div class="penguins">
+        🐧♡🐧
+    </div>
+
+    <button onclick="enterWorld()">
+        Enter our little world ♡
+    </button>
+
+</section>
+
+<section class="content hidden" id="welcome">
+
+    <h2>I'm so happy you're here.</h2>
+
+    <p>
+        I made this little place just for us.
+        A place filled with memories, little surprises,
+        silly moments and all the things that make
+        our story ours.
+        <br><br>
+        No matter how far apart we are,
+        this little world will always belong to us.
+        <br><br>
+        I love you. ♡
+    </p>
+
+</section>
+
+<footer>
+    Made with love ♡
+</footer>
+
+<script>
+
+function enterWorld() {
+
+    const section = document.getElementById("welcome");
+
+    section.classList.remove("hidden");
+
+    section.scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+
+</script>
+
+</body>
+</html>

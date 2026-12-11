@@ -3,141 +3,146 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Our Little World ♡</title>
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+* { box-sizing:border-box; }
 
 body {
-    font-family: Georgia, serif;
-    background: #f9f1ed;
-    color: #594b49;
-    overflow-x: hidden;
+    margin:0;
+    font-family:Georgia,serif;
+    background:#fbf4f0;
+    color:#624e50;
 }
 
 .hero {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 30px;
-    background: linear-gradient(
-        160deg,
-        #f8e9e5,
-        #f5d9d4,
-        #ead5dc
-    );
-    position: relative;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:25px;
+    background:linear-gradient(145deg,#f9e9e5,#ead9e0);
 }
 
-.small-title {
-    font-size: 13px;
-    letter-spacing: 5px;
-    text-transform: uppercase;
-    margin-bottom: 25px;
-    color: #9c7779;
+.eyebrow {
+    letter-spacing:5px;
+    font-size:12px;
+    color:#a17c80;
+    text-transform:uppercase;
 }
 
 h1 {
-    font-size: clamp(42px, 9vw, 75px);
-    font-weight: normal;
-    margin-bottom: 20px;
+    font-size:clamp(43px,9vw,76px);
+    font-weight:normal;
+    margin:25px 0 15px;
 }
 
 .subtitle {
-    font-size: 17px;
-    font-style: italic;
-    color: #876e70;
-    margin-bottom: 35px;
+    font-style:italic;
+    color:#94777b;
 }
 
 .penguins {
-    font-size: 75px;
-    margin: 15px 0 35px;
+    font-size:75px;
+    margin:30px;
 }
 
 button {
-    background: #a77f83;
-    color: white;
-    border: none;
-    padding: 16px 35px;
-    border-radius: 40px;
-    font-family: Georgia, serif;
-    font-size: 15px;
-    cursor: pointer;
-    transition: 0.3s;
+    border:0;
+    background:#a77f83;
+    color:white;
+    padding:15px 28px;
+    border-radius:30px;
+    font-family:Georgia,serif;
+    font-size:15px;
+    cursor:pointer;
+    margin:7px;
 }
 
-button:hover {
-    background: #89656a;
-    transform: translateY(-3px);
+button:hover { background:#805f64; }
+
+nav {
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    padding:20px;
+    gap:5px;
+    background:#f4e5e3;
 }
 
-.heart {
-    position: absolute;
-    color: #c28e96;
-    opacity: 0.5;
-    font-size: 22px;
+nav button {
+    background:transparent;
+    color:#795e62;
+    border:1px solid #d9bfc1;
 }
 
-.heart.one {
-    top: 15%;
-    left: 15%;
+section.page {
+    display:none;
+    min-height:65vh;
+    padding:70px 25px;
+    text-align:center;
 }
 
-.heart.two {
-    top: 25%;
-    right: 17%;
+section.page.active { display:block; }
+
+h2 {
+    font-weight:normal;
+    font-size:35px;
+    margin-bottom:25px;
 }
 
-.heart.three {
-    bottom: 15%;
-    left: 22%;
+.text {
+    max-width:550px;
+    margin:auto;
+    line-height:1.9;
+    font-size:17px;
 }
 
-.heart.four {
-    bottom: 25%;
-    right: 15%;
-}
-
-.content {
-    min-height: 65vh;
-    padding: 100px 25px;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-}
-
-.content h2 {
-    font-size: 36px;
-    font-weight: normal;
-    margin-bottom: 25px;
-}
-
-.content p {
-    max-width: 500px;
-    line-height: 1.9;
-    font-size: 17px;
+.card {
+    background:#fffaf7;
+    border:1px solid #ecd9d6;
+    border-radius:18px;
+    padding:25px;
+    max-width:500px;
+    margin:20px auto;
 }
 
 footer {
-    text-align: center;
-    padding: 30px;
-    font-size: 13px;
-    color: #a78c8d;
+    text-align:center;
+    padding:30px;
+    color:#a58a8b;
 }
 
-.hidden {
-    display: none;
+#admin {
+    display:none;
+    background:#f0e2e0;
+    padding:25px;
+    text-align:center;
+}
+
+#admin textarea {
+    width:90%;
+    max-width:500px;
+    min-height:80px;
+    padding:12px;
+    border:1px solid #c9a9aa;
+    border-radius:10px;
+    font-family:Georgia,serif;
+    margin:8px;
+}
+
+#admin input {
+    padding:10px;
+    border:1px solid #c9a9aa;
+    border-radius:8px;
+    margin:8px;
+}
+
+[contenteditable="true"] {
+    outline:2px dashed #b88d94;
+    outline-offset:5px;
 }
 
 </style>
@@ -145,38 +150,34 @@ footer {
 
 <body>
 
-<section class="hero">
+<div class="hero">
 
-    <span class="heart one">♡</span>
-    <span class="heart two">✧</span>
-    <span class="heart three">♡</span>
-    <span class="heart four">✧</span>
+    <div class="eyebrow">A little place for us</div>
 
-    <div class="small-title">
-        A little place for us
-    </div>
+    <h1 contenteditable="false">Our Little World</h1>
 
-    <h1>Our Little World</h1>
-
-    <p class="subtitle">
+    <p class="subtitle" contenteditable="false">
         Two hearts, two places, one little world.
     </p>
 
-    <div class="penguins">
-        🐧♡🐧
-    </div>
+    <div class="penguins">🐧♡🐧</div>
 
-    <button onclick="enterWorld()">
+    <button onclick="showPage('welcome')">
         Enter our little world ♡
     </button>
 
-</section>
+</div>
 
-<section class="content hidden" id="welcome">
+<nav>
+    <button onclick="showPage('story')">Our Story</button>
+    <button onclick="showPage('memories')">Memories</button>
+    <button onclick="showPage('letters')">Open When...</button>
+    <button onclick="showPage('surprise')">Surprise ♡</button>
+</nav>
 
-    <h2>I'm so happy you're here.</h2>
-
-    <p>
+<section id="welcome" class="page active">
+    <h2 contenteditable="false">I'm so happy you're here.</h2>
+    <div class="text" contenteditable="false">
         I made this little place just for us.
         A place filled with memories, little surprises,
         silly moments and all the things that make
@@ -186,26 +187,178 @@ footer {
         this little world will always belong to us.
         <br><br>
         I love you. ♡
-    </p>
+    </div>
+</section>
 
+<section id="story" class="page">
+    <h2>Our Story ♡</h2>
+    <div class="card">
+        <h3 contenteditable="false">The beginning</h3>
+        <p contenteditable="false">
+            Every beautiful story has a beginning.
+            And I'm so glad ours started.
+        </p>
+    </div>
+    <div class="card">
+        <h3 contenteditable="false">Our first date</h3>
+        <p contenteditable="false">
+            A day I'll always remember.
+        </p>
+    </div>
+    <div class="card">
+        <h3 contenteditable="false">Us</h3>
+        <p contenteditable="false">
+            And so many more memories to come.
+        </p>
+    </div>
+</section>
+
+<section id="memories" class="page">
+    <h2>Our Memories ♡</h2>
+    <div class="card">
+        <p contenteditable="false">
+            Every picture tells a little piece of our story.
+        </p>
+        <input type="file" accept="image/*"
+        onchange="addImage(event)">
+        <div id="gallery"></div>
+    </div>
+</section>
+
+<section id="letters" class="page">
+    <h2>Open When... ♡</h2>
+
+    <div class="card">
+        <h3>When you miss me</h3>
+        <p contenteditable="false">
+            I wish I could be right there with you.
+            Remember that distance doesn't change
+            how much I love you.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>When you need reassurance</h3>
+        <p contenteditable="false">
+            You are loved. Always remember that.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>When you're feeling down</h3>
+        <p contenteditable="false">
+            You can do this. I believe in you.
+        </p>
+    </div>
+</section>
+
+<section id="surprise" class="page">
+    <h2>A little surprise ♡</h2>
+    <div class="card">
+        <p contenteditable="false">
+            If I could choose one place to be,
+            it would always be next to you.
+        </p>
+        <button onclick="reveal()">Click for a little message</button>
+        <p id="secret" style="display:none">
+            You're my favourite person. ♡
+        </p>
+    </div>
 </section>
 
 <footer>
-    Made with love ♡
+    Made with love, just for us ♡
 </footer>
+
+<div style="text-align:center;padding:25px">
+    <button onclick="toggleAdmin()">⚙ Edit website</button>
+</div>
+
+<div id="admin">
+    <h2>Website Editor ♡</h2>
+    <p>Click on any highlighted text to edit it.</p>
+
+    <button onclick="enableEditing()">Enable editing</button>
+    <button onclick="saveWebsite()">Save & export website</button>
+
+    <p id="status"></p>
+
+    <p>
+        Your changes are saved in the exported HTML file.
+        Upload that file to GitHub to publish them.
+    </p>
+</div>
 
 <script>
 
-function enterWorld() {
+function showPage(id) {
+    document.querySelectorAll('.page').forEach(p => {
+        p.classList.remove('active');
+    });
+    document.getElementById(id).classList.add('active');
+    document.getElementById(id).scrollIntoView({
+        behavior:'smooth'
+    });
+}
 
-    const section = document.getElementById("welcome");
+function reveal() {
+    document.getElementById('secret').style.display='block';
+}
 
-    section.classList.remove("hidden");
+function toggleAdmin() {
+    const admin=document.getElementById('admin');
+    admin.style.display=admin.style.display==='block'?'none':'block';
+}
 
-    section.scrollIntoView({
-        behavior: "smooth"
+function enableEditing() {
+    document.querySelectorAll('[contenteditable]').forEach(el => {
+        el.contentEditable='true';
+    });
+    document.getElementById('status').textContent=
+        'Editing enabled! Click on any text to change it.';
+}
+
+function addImage(event) {
+    const file=event.target.files[0];
+    if(!file) return;
+
+    const reader=new FileReader();
+
+    reader.onload=function(e) {
+        const img=document.createElement('img');
+        img.src=e.target.result;
+        img.style.width='100%';
+        img.style.maxWidth='350px';
+        img.style.borderRadius='15px';
+        img.style.margin='10px';
+        document.getElementById('gallery').appendChild(img);
+    };
+
+    reader.readAsDataURL(file);
+}
+
+function saveWebsite() {
+    document.querySelectorAll('[contenteditable]').forEach(el => {
+        el.contentEditable='false';
     });
 
+    document.getElementById('admin').style.display='none';
+
+    const html='<!DOCTYPE html>\n'+
+        document.documentElement.outerHTML;
+
+    const blob=new Blob([html],{type:'text/html'});
+    const url=URL.createObjectURL(blob);
+
+    const a=document.createElement('a');
+    a.href=url;
+    a.download='index.html';
+    a.click();
+
+    URL.revokeObjectURL(url);
+
+    document.getElementById('status').textContent=
+        'Your updated website has been exported! ♡';
 }
 
 </script>
